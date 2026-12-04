@@ -1,0 +1,4 @@
+# Silver Client 3.30 and newer: keys that no longer work. One key id a line, # for a note.
+# Silva's build writes this list for him (Keys > The stopped list > Copy the list).
+# A stopped key keeps working until that player's launcher next reaches the internet.
+# (bans.txt is only read by 3.29 and older.)

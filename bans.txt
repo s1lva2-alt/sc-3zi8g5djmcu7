@@ -1,3 +1,4 @@
-# Silver Client: keys that no longer work. One key id a line, # for a note.
-# Silva's build writes this list for him (Keys > The stopped list > Copy the list).
-# A stopped key keeps working until that player's launcher next reaches the internet.
+# Silver Client 3.29 and older: keys that no longer work. One key id a line, # for a note.
+# Only old versions read this file. 3.30 and newer read stopped.txt instead,
+# so a key listed here makes old copies stop until they get the newest Silver Launcher.
+7c71c381   # everyone on 3.29 or older: update to 3.30 (github.com/s1lva2-alt/sc-3zi8g5djmcu7/releases/latest)
